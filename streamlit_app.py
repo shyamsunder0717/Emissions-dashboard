@@ -649,7 +649,7 @@ st.download_button(
 )
 
 st.markdown("### Dataset preview")
-st.dataframe(df.head(2000))
+st.dataframe(df.head(135409))
 st.markdown(
     "**Credits & notes:** Data loaded from `emissions_data.csv`. "
     "When using Gemini or Google APIs, be mindful of API costs and rate limits."
