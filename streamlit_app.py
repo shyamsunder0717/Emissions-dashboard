@@ -14,12 +14,12 @@ from sklearn.metrics.pairwise import cosine_similarity
 # -----------------------------------------------------------------------------
 # 0. ENV + OPTIONAL GEMINI
 # -----------------------------------------------------------------------------
-load_dotenv()  # Load .env if present
+load_dotenv()  # Load .env
 
 try:
     import google.generativeai as genai
 except Exception:
-    genai = None  # Gemini not available
+    genai = None  
 
 
 # -----------------------------------------------------------------------------
@@ -100,7 +100,7 @@ else:
         parsed = pd.to_datetime(df[orig_date_col], errors="coerce", infer_datetime_format=True)
         df["year"] = parsed.dt.year
 
-        # try dayfirst if needed
+        # try dayfirst
         if df["year"].isna().sum() > 0:
             parsed2 = pd.to_datetime(
                 df[orig_date_col], errors="coerce", dayfirst=True, infer_datetime_format=True
@@ -555,7 +555,7 @@ with col2:
             for i, s in enumerate(supporting):
                 st.write(f"{i + 1}. {s}")
 
-        # 4) Gemini answer (optional)
+        # 4) Gemini answer
         used_local_fallback = False
         if GEMINI_KEY and genai is not None:
             try:
@@ -649,7 +649,7 @@ st.download_button(
 )
 
 st.markdown("### Dataset preview")
-st.dataframe(df.head(200))
+st.dataframe(df.head(2000))
 st.markdown(
     "**Credits & notes:** Data loaded from `emissions_data.csv`. "
     "When using Gemini or Google APIs, be mindful of API costs and rate limits."
