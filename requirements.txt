@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+requests
+google-generativeai
+python-dotenv
+google-genai
+langchain-google-genai
+textwrap3
+google-api-python-client
