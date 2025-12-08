@@ -10,7 +10,7 @@ It also includes a smart RAG-powered chat assistant capable of:
 ---
 
 ## 🚀 Live App
-👉 https://<your-app-url>.streamlit.app
+👉 https://emissions-dashboard-gemini.streamlit.app/(https://emissions-dashboard-gemini.streamlit.app/)
 
 ---
 
